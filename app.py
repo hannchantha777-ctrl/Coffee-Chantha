@@ -85,7 +85,7 @@ def get_db_engine():
     except KeyError as e:
         st.error("❌ មិនឃើញ key ក្នុង secrets.toml")
         st.code('''[postgres]
-url = "postgresql://postgres:Chantha%4003031991@db.oniprrzdrodlfloddoce.supabase.co:5432/postgres"''')
+url = "postgresql://postgres.oniprrzdrodlfloddoce:Chantha%4007031988@aws-0-ap-southeast-1.pooler.supabase.com:5432/postgres"''')
         st.stop()
     except Exception as e:
         st.error(f"❌ មិនអាចតភ្ជាប់ Database បានទេ:\n\n{type(e).__name__}: {e}")
